@@ -9,13 +9,15 @@
 <body>
     <h1>アークナイツ：エンドフィールド<br>略称ジェネレーター</h1>
 
-    <div>
-        <input type="radio" id="arknights-endfield" name="fullname" value="arknights-endfield" checked>
-        <label for="arknights-endfield">アークナイツ：エンドフィールド</label>
-    </div>
-    <div>
-        <input type="radio" id="endfield" name="fullname" value="endfield">
-        <label for="endfield">エンドフィールド</label>
+    <div id="selector-div">
+        <div class="radio-div">
+            <input type="radio" id="arknights-endfield" name="fullname" value="arknights-endfield" checked>
+            <label for="arknights-endfield">アークナイツ：エンドフィールド</label>
+        </div>
+        <div class="radio-div">
+            <input type="radio" id="endfield" name="fullname" value="endfield">
+            <label for="endfield">エンドフィールド</label>
+        </div>
     </div>
     
     <button id="generate-button" onclick="generateAbbreviation()">略称を生成</button>
