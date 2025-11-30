@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アークナイツ：エンドフィールド 略称ジェネレーター</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>アークナイツ：エンドフィールド<br>略称ジェネレーター</h1>
+
+    <div>
+        <input type="radio" id="arknights-endfield" name="fullname" value="arknights-endfield" checked>
+        <label for="arknights-endfield">アークナイツ：エンドフィールド</label>
+    </div>
+    <div>
+        <input type="radio" id="endfield" name="fullname" value="endfield">
+        <label for="endfield">エンドフィールド</label>
+    </div>
+    
+    <button id="generate-button" onclick="generateAbbreviation()">略称を生成</button>
+    <div class="copy-container">
+        <button id="copy-button" onclick="copyToClipBoard()">クリップボードにコピー</button>
+        <span id="tooltip" class="feedback-tooltip">クリップボードにコピーしました！ ✅</span>
+    </div>
+    <button id="share-button" onclick="shareToX()">Xで共有</button>
+
+    <div id="output"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
