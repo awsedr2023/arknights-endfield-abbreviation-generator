@@ -155,11 +155,14 @@ button:disabled {
 
 @media screen and (max-width: 370px) {
     h1 {
-        font-size: 1.2em;
+        font-size: 1.1em;
     }
 
     label {
         font-size: 1.0em;
     }
 
+    #selector-div {
+        width: 290px; 
+    }
 }
